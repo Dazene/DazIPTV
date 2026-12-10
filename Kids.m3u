@@ -11,6 +11,18 @@ http://dmitry-tv.ddns.net/hls/zabava/CH_DISNEY_4.m3u8
 http://dmitry-tv.ddns.net/hls/zabava/CH_DISNEY_6.m3u8
 #EXTINF:-1, Солнце (+7)
 http://dmitry-tv.ddns.net/hls/zabava/CH_DISNEY_7.m3u8
+#EXTINF:-1, Карусель
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL.m3u8
+#EXTINF:-1, Карусель (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_2.m3u8
+#EXTINF:-1, Карусель (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_4.m3u8
+#EXTINF:-1, Карусель (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_6.m3u8
+#EXTINF:-1, Карусель (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_7.m3u8
+#EXTINF:-1, Карусель (+8)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_8.m3u8
 #EXTINF:-1, В гостях у сказки
 http://dmitry-tv.ddns.net/hls/CH_VGOSTYAHUSKAZKI.m3u8
 #EXTINF:-1, В гостях у сказки HD
@@ -37,3 +49,7 @@ https://bl.RUTUBE.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=m0
 https://bl.RUTUBE.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=zc-rTHyAiR9xpSqKG6mgjw&e=2092608944&scheme=https
 #EXTINF:-1, Мультаташечки
 https://bl.RUTUBE.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=mvu1Ogj2Q7Irr8r1oDuvJA&e=2092608945&scheme=https
+#EXTINF:-1, Cartoon Network
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=Z4nfnCLHy-JQkg5Ld4CetQ&e=2096328418&scheme=https
+#EXTINF:-1, Ключайка
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=UFQIU4KZHUVVN5tGxRrcHg&e=2096328418&scheme=https
